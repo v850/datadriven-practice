@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/solid_goose_1155), committ
 |---|---|---|---|
 | [The Regulars](./practice/sql/the-regulars) | SQL | Medium | 2026-09-26 |
 | [Familiar Strangers](./practice/sql/familiar-strangers) | SQL | Hard | 2026-09-26 |
-| [Best Day for Ad Revenue](./practice/sql/best-day-for-ad-revenue) | SQL | Medium | 2026-09-25 |
+| [After These Messages](./practice/sql/after-these-messages) | SQL | Medium | 2026-09-25 |
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-09-25 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-09-09 |
 
